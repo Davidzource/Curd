@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Gestión de pedidos{% endblock %}</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{% url 'lista_pedidos' %}">Listado de pedidos</a> |
+            <a href="{% url 'crear_pedido' %}">Crear pedido</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <hr>
+        <small>Gestión de pedidos - Demo</small>
+    </footer>
+</body>
+</html>

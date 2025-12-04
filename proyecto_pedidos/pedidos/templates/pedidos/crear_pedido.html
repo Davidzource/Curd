@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+{% extends 'pedidos/base.html' %}
+
+{% block title %}Crear pedido{% endblock %}
+
+{% block content %}
+<h1>Crear pedido</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Guardar</button>
+</form>
+<p><a href="{% url 'lista_pedidos' %}">Volver al listado</a></p>
+{% endblock %}
